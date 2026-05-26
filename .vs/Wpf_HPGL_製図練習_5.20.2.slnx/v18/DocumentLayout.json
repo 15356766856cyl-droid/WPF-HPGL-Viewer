@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|solutionrelative:MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|solutionrelative:MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|c:\\users\\user\\source\\repos\\wpf_hpgl_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\hpglrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68EA5CC7-A408-4AA7-B805-2C03CAE24B7D}|Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2_\u5B8C\u6210\u30F4\u30A1\u30FC\u30B8\u30E7\u30F3.csproj|solutionrelative:hpglrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 210,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HPGLRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\HPGLRenderer.cs",
+              "RelativeDocumentMoniker": "HPGLRenderer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\HPGLRenderer.cs",
+              "RelativeToolTip": "HPGLRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:21:45.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:02:14.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Wpf_HPGL_\u88FD\u56F3\u7DF4\u7FD2_5.20.2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T05:17:36.426Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
