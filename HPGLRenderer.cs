@@ -415,7 +415,7 @@ namespace Wpf_HPGL_製図練習_5._20._2
             //--------------------------------
 
             double endAngle =
-                startAngle +
+                startAngle  +
                 sweepAngle * Math.PI / 180.0;
 
             float endX =
